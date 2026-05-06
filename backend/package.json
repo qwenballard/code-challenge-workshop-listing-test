@@ -19,7 +19,7 @@
     "jsonwebtoken": "^8.5.1",
     "mocha": "^8.4.0",
     "moment": "^2.29.1",
-    "mongoose": "^5.12.12",
+    "mongoose": "^6.13.9",
     "morgan": "^1.10.0",
     "node-gyp": "^8.1.0",
     "passport": "^0.4.1",
