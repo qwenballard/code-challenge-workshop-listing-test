@@ -20,7 +20,7 @@
     "mocha": "^8.4.0",
     "moment": "^2.29.1",
     "mongoose": "^5.12.12",
-    "morgan": "^1.10.0",
+    "morgan": "^1.11.0",
     "node-gyp": "^8.1.0",
     "passport": "^0.4.1",
     "passport-local": "^1.0.0",
